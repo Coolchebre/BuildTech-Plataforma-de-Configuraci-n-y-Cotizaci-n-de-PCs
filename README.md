@@ -1,2 +1,2 @@
-# BuildTech-Plataforma-de-Configuraci-n-y-Cotizaci-n-de-PCs
+# BuildTech-Plataforma-de-Configuración-y-Cotización-de-PCs
 Plataforma web enfocada en usuarios interesados en armar computadores personalizados.
